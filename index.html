@@ -1,18 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My homework template</title>
-    <link rel="stylesheet" href="./styles/styles.css">
-</head>
-<body>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
     <header></header>
     <main>
-        <section>
-             <h1>Homework #_</h1>
-        </section>        
+      <section>
+        <h1 class="main-title">Форма з псевдоелементами</h1>
+        <form class="custom-form" action="#">
+          <h2 class="form-title">Якась форма,<br />котра щось робить</h2>
+
+          <fieldset class="form-group">
+            <legend class="group-legend">Оберіть один варіант</legend>
+            <div class="option-item">
+              <input
+                type="radio"
+                name="single-choice"
+                id="option1"
+                class="custom-radio"
+                value="option1"
+              />
+              <label for="option1" class="radio-label">Варіант 1</label>
+            </div>
+            <div class="option-item">
+              <input
+                type="radio"
+                name="single-choice"
+                id="option2"
+                class="custom-radio"
+                value="option2"
+              />
+              <label for="option2" class="radio-label">Варіант 2</label>
+            </div>
+            <div class="option-item">
+              <input
+                type="radio"
+                name="single-choice"
+                id="option3"
+                class="custom-radio"
+                value="option3"
+              />
+              <label for="option3" class="radio-label">Варіант 3</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend class="group-legend">Оберіть додаткові варіанти</legend>
+            <div class="option-item">
+              <input
+                type="checkbox"
+                name="extra-choice"
+                id="checkbox1"
+                class="custom-checkbox"
+                value="option4"
+              />
+              <label for="checkbox1" class="checkbox-label"
+                >Якийсь варіант відповіді</label
+              >
+            </div>
+            <div class="option-item">
+              <input
+                type="checkbox"
+                name="extra-choice"
+                id="checkbox2"
+                class="custom-checkbox"
+                value="option5"
+              />
+              <label for="checkbox2" class="checkbox-label"
+                >Другий варіант відповіді</label
+              >
+            </div>
+            <div class="option-item">
+              <input
+                type="checkbox"
+                name="extra-choice"
+                id="checkbox3"
+                class="custom-checkbox"
+                value="option6"
+              />
+              <label for="checkbox3" class="checkbox-label"
+                >Третій варіант відповіді</label
+              >
+            </div>
+          </fieldset>
+
+          <button type="submit" class="submit-btn">Надіслати</button>
+        </form>
+      </section>
     </main>
     <footer></footer>
-</body>
-</html> 
+  </body>
+</html>
