@@ -1,18 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My homework template</title>
-    <link rel="stylesheet" href="./styles/styles.css">
-</head>
-<body>
-    <header></header>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link active">HOMEPAGE</a></li>
+            <li><a href="#about" class="nav-link">ABOUT AUTHOR</a></li>
+            <li><a href="#projects" class="nav-link">WORKS</a></li>
+            <li><a href="#video" class="nav-link">PROCESS</a></li>
+            <li><a href="#footer" class="nav-link">CONTACTS</a></li>
+          </ul>
+        </nav>
+
+        <div class="hero-content">
+          <h1 class="hero-title">Design and layout</h1>
+          <p class="hero-text">
+            Lorem Ipsum is fish text often used in print and web design. Lorem
+            Ipsum has been the standard "fish" for Latin texts since the early
+            16th century.
+          </p>
+          <a href="#footer" class="btn">WRITE ME</a>
+        </div>
+      </div>
+    </header>
     <main>
-        <section>
-             <h1>Homework #_</h1>
-        </section>        
+      <section id="about" class="about">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About me</h2>
+            <p class="section-text">
+              Lorem Ipsum is fish text often used in print and web design. Lorem
+              Ipsum has been the standard "fish" for Latin texts since the early
+              16th century.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <div class="container">
+          <ul class="projects-list">
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+            <li class="project-item">
+              <img
+                src="./image/Group.png"
+                alt="Project icon"
+                class="project-icon"
+              />
+              <div class="project-info">
+                <span class="project-number">40+</span>
+                <span class="project-label">projects</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="video" class="video-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">How do I work</h2>
+            <p class="section-text">
+              Lorem Ipsum is fish text often used in print and web design. Lorem
+              Ipsum has been the standard "fish" for Latin texts since the early
+              16th century.
+            </p>
+          </div>
+
+          <img
+            src="./image/Без імені.png"
+            alt="Coding process"
+            class="video-poster"
+          />
+        </div>
+      </section>
     </main>
-    <footer></footer>
-</body>
-</html> 
+
+    <footer id="footer" class="footer">
+      <div class="container footer-container">
+        <div class="footer-info">
+          <h3 class="footer-title">John Smith</h3>
+          <p class="footer-copy">(c) 2026. All rights reserved.</p>
+        </div>
+
+        <div class="footer-socials">
+          <a
+            class="social-link"
+            href="https://facebook.com"
+            target="_blank"
+            aria-label="Facebook"
+          >
+            <i class="icon fa-brands fa-facebook"></i>
+          </a>
+          <a
+            class="social-link"
+            href="https://x.com"
+            target="_blank"
+            aria-label="Twitter"
+          >
+            <i class="icon fa-brands fa-twitter"></i>
+          </a>
+          <a
+            class="social-link"
+            href="https://instagram.com"
+            target="_blank"
+            aria-label="Instagram"
+          >
+            <i class="icon fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
