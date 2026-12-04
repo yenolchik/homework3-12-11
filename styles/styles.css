@@ -18,24 +18,24 @@ body {
 }
 
 .container {
-  max-width: 71.25rem; /* 1110px + 30px падінги */
+  max-width: 71.25rem;
   width: 100%;
   margin: 0 auto;
-  padding: 0 0.9375rem; /* 15px */
+  padding: 0 0.9375rem;
 }
 
 .header {
   background-color: #eeeff1;
-  padding-top: 4.9375rem; /* 79px */
-  padding-bottom: 8.8125rem; /* 141px */
+  padding-top: 4.9375rem;
+  padding-bottom: 8.8125rem;
 }
 
 .nav-list {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 2.625rem; /* 42px */
-  margin-bottom: 9.4375rem; /* 151px */
+  gap: 2.625rem;
+  margin-bottom: 9.4375rem;
 }
 
 .nav-link {
@@ -53,19 +53,19 @@ body {
 }
 
 .hero-content {
-  max-width: 33.8125rem; /* 541px */
+  max-width: 33.8125rem;
 }
 
 .hero-title {
-  font-size: 3rem; /* 48px */
+  font-size: 3rem;
   font-weight: 700;
   color: #000000;
   line-height: 1.2;
-  margin-bottom: 3.75rem; /* 60px */
+  margin-bottom: 3.75rem;
 }
 
 .hero-text {
-  margin-bottom: 4.0625rem; /* 65px */
+  margin-bottom: 4.0625rem;
 }
 
 .btn {
@@ -74,7 +74,7 @@ body {
   color: #ffffff;
   text-decoration: none;
   letter-spacing: 0.1em;
-  padding: 1.25rem 2.5625rem; /* 20px 41px */
+  padding: 1.25rem 2.5625rem;
   transition: background-color 0.3s ease;
 }
 
@@ -83,26 +83,26 @@ body {
 }
 
 .section-header {
-  max-width: 33.75rem; /* 540px */
+  max-width: 33.75rem;
   margin: 0 auto;
   text-align: center;
 }
 
 .section-title {
-  font-size: 2rem; /* 32px */
+  font-size: 2rem;
   font-weight: 700;
   color: #000000;
-  margin-bottom: 2.5rem; /* 40px */
+  margin-bottom: 2.5rem;
 }
 
 .about {
-  padding-top: 7rem; /* 112px */
-  padding-bottom: 6.25rem; /* 100px */
+  padding-top: 7rem;
+  padding-bottom: 6.25rem;
 }
 
 .projects {
   background-color: #34547a;
-  padding: 6.25rem 0; /* 100px */
+  padding: 6.25rem 0;
 }
 
 .projects-list {
@@ -110,18 +110,18 @@ body {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1.875rem; /* 30px */
+  gap: 1.875rem;
 }
 
 .project-item {
   display: flex;
   align-items: center;
-  gap: 1.25rem; /* 20px */
+  gap: 1.25rem;
   color: #ffffff;
 }
 
 .project-icon {
-  width: 3.125rem; /* 50px */
+  width: 3.125rem;
   height: 3.125rem;
 }
 
@@ -132,24 +132,24 @@ body {
 }
 
 .project-number {
-  font-size: 1.3125rem; /* 21px */
+  font-size: 1.3125rem;
   font-weight: 700;
-  margin-bottom: 0.3125rem; /* 5px */
+  margin-bottom: 0.3125rem;
 }
 
 .video-section {
   background-color: #eeeff1;
-  padding: 6.25rem 0; /* 100px */
+  padding: 6.25rem 0;
 }
 
 .video-section .section-header {
-  margin-bottom: 3.5625rem; /* 57px */
+  margin-bottom: 3.5625rem;
 }
 
 .video-poster {
   display: block;
   width: 100%;
-  max-width: 69.375rem; /* 1110px */
+  max-width: 69.375rem;
   height: auto;
   margin: 0 auto;
 }
@@ -157,7 +157,7 @@ body {
 .footer {
   background-color: #34547a;
   color: #44aea4;
-  padding: 3.125rem 0; /* 50px */
+  padding: 3.125rem 0;
 }
 
 .footer-container {
@@ -169,13 +169,13 @@ body {
 }
 
 .footer-title {
-  font-size: 1.3125rem; /* 21px */
+  font-size: 1.3125rem;
   font-weight: 700;
-  margin-bottom: 0.625rem; /* 10px */
+  margin-bottom: 0.625rem;
 }
 
 .footer-copy {
-  font-size: 0.8125rem; /* 13px */
+  font-size: 0.8125rem;
 }
 
 .social-link {
@@ -190,7 +190,101 @@ body {
 
 .icon {
   display: inline-block;
-  font-size: 1.875rem; /* 30px */
-  margin-left: 1.5rem; /* 24px */
+  font-size: 1.875rem;
+  margin-left: 1.5rem;
   color: inherit;
+}
+
+@media (max-width: 992px) {
+  .header {
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+  }
+
+  .nav-list {
+    margin-bottom: 5rem;
+    gap: 1.5rem;
+  }
+
+  .about,
+  .projects,
+  .video-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .projects-list {
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .project-item {
+    width: calc(33.333% - 2rem);
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    padding-top: 2rem;
+    padding-bottom: 3.5rem;
+    text-align: center;
+  }
+
+  .nav-list {
+    justify-content: center;
+    margin-bottom: 3rem;
+    gap: 1rem 1.25rem;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-text {
+    margin-bottom: 2rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .about,
+  .projects,
+  .video-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .section-title {
+    font-size: 1.625rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .video-section .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .project-item {
+    width: calc(50% - 1rem);
+  }
+
+  .footer {
+    padding: 2rem 0;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .icon {
+    margin: 0 0.75rem;
+  }
 }
